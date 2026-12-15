@@ -15,6 +15,7 @@ function injectContent(): Plugin {
 
 export default defineConfig({
   plugins: [injectContent()],
+  server: { port: 5175 },
   test: {
     include: ['tests/**/*.test.ts'],
   },
