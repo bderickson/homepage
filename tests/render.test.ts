@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Window } from 'happy-dom';
-import { renderBody, renderHead, renderWorkBody } from '../src/render';
+import { renderBody, renderHead, renderNotFoundBody, renderWorkBody } from '../src/render';
 import type { Content } from '../src/types';
 
 const fixture: Content = {
@@ -51,6 +51,7 @@ const fixture: Content = {
       { text: 'Kind and patient.', by: 'Sam, manager' },
     ],
   },
+  notFound: { title: 'Lost & found', text: "That page isn't here." },
 };
 
 function parse(html: string): Document {
@@ -228,6 +229,16 @@ describe('renderWorkBody', () => {
   it('leaves out the quotes section when there are none', () => {
     const doc = parse(renderWorkBody({ ...fixture, work: { ...fixture.work, quotes: [] } }));
     expect(doc.querySelector('#quotes')).toBeNull();
+  });
+});
+
+describe('renderNotFoundBody', () => {
+  it('links back home, then explains, escaped', () => {
+    const doc = parse(renderNotFoundBody(fixture));
+    expect(doc.querySelector('header a')?.getAttribute('href')).toBe('/');
+    expect(doc.querySelector('h1')?.textContent).toBe('Lost & found');
+    expect(doc.querySelector('main p')?.textContent).toBe("That page isn't here.");
+    expect(doc.querySelector('footer')?.textContent).toContain('Test Person');
   });
 });
 

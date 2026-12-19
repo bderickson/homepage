@@ -57,4 +57,6 @@ export interface Content {
   /** Shown in a separate section after `projects`; the section is left out when empty. */
   otherProjects: Project[];
   work: WorkPage;
+  /** The page Vercel serves for unknown paths. */
+  notFound: { title: string; text: string };
 }

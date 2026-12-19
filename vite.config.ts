@@ -14,8 +14,8 @@ function injectContentPlugin(): Plugin {
 export default defineConfig({
   plugins: [injectContentPlugin()],
   server: { port: 5175 },
-  // One entry per page; work/index.html is served at /work/.
-  build: { rollupOptions: { input: { main: 'index.html', work: 'work/index.html' } } },
+  // One entry per page; work/index.html is served at /work/, and Vercel serves 404.html for unknown paths.
+  build: { rollupOptions: { input: { main: 'index.html', work: 'work/index.html', notFound: '404.html' } } },
   test: {
     include: ['tests/**/*.test.ts'],
   },

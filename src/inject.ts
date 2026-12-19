@@ -1,4 +1,4 @@
-import { renderBody, renderHead, renderWorkBody } from './render';
+import { renderBody, renderHead, renderNotFoundBody, renderWorkBody } from './render';
 import type { Content } from './types';
 
 /**
@@ -10,5 +10,7 @@ export function injectContent(html: string, c: Content): string {
     .replace('<!--head-->', () => renderHead(c))
     .replace('<!--body-->', () => renderBody(c))
     .replace('<!--work-head-->', () => renderHead(c, { title: c.work.title, path: '/work/', description: c.work.description }))
-    .replace('<!--work-body-->', () => renderWorkBody(c));
+    .replace('<!--work-body-->', () => renderWorkBody(c))
+    .replace('<!--404-head-->', () => renderHead(c, { title: c.notFound.title, path: '/404', noindex: true }))
+    .replace('<!--404-body-->', () => renderNotFoundBody(c));
 }

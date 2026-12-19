@@ -21,7 +21,7 @@ export const content: Content = {
     { label: 'GitHub', href: 'https://github.com/bderickson' },
     { label: 'Email', href: 'mailto:brian.r.derickson@gmail.com' },
   ],
-  // repoUrl is added by each project's publishing PR (see docs/publishing/checklist.md).
+  // A project gets a repoUrl once its repo is public.
   projects: [
     {
       name: 'Would You Rather',
@@ -75,7 +75,7 @@ export const content: Content = {
       },
     },
   ],
-  // The /work/ page. Quotes need each person's OK before launch; reviews are usually confidential.
+  // The /work/ page.
   work: {
     linkLabel: 'Learn more about my professional life',
     title: 'Work',
@@ -126,5 +126,9 @@ export const content: Content = {
         ],
       },
     ],
+  },
+  notFound: {
+    title: 'Page not found',
+    text: "There's nothing at this address. It may have moved, or the link may have a typo.",
   },
 };
