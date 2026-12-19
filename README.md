@@ -11,7 +11,7 @@ npm run build    # static output in dist/
 
 ## Editing
 
-- All copy and links are in [`src/content.ts`](src/content.ts), including the `/work/` page (`work/index.html`).
+- All copy and links are in [`src/content.ts`](src/content.ts), including the `/work/` page (`work/index.html`) and the 404 page (`404.html`).
 - Resume: replace `public/resume.pdf` with a fresh PDF download of the resume.
 - Header photo: `public/photo.jpg`, a 640px square. The link preview uses it too, so regenerate `public/og.png` after changing it.
 - Link preview: edit `assets/og.html`, then regenerate `public/og.png` from the repo root (macOS, Chrome):
@@ -22,7 +22,20 @@ npm run build    # static output in dist/
 
 - Open a PR: CI runs tests + build, and Vercel posts a preview URL on the PR.
 - Merge to `main`: Vercel deploys to production at https://derickson.me.
-- Convention: changes go through PRs.
+- `main` is protected: changes go through a PR, and the `test` check must pass.
+- Dependabot opens grouped monthly PRs for npm packages and GitHub Actions. The Actions are pinned to commit SHAs.
+
+## Hosting
+
+[`vercel.json`](vercel.json) sets the response headers. The site ships no JavaScript, so the Content-Security-Policy allows only same-origin styles and images. The rest:
+
+- HSTS
+- `nosniff`
+- A strict referrer policy
+- Long-lived caching for Vite's hashed files in `/assets/`
+- Trailing-slash URLs, so each page has one address
+
+`public/robots.txt` and `public/sitemap.xml` cover search engines. Add new pages to the sitemap.
 
 ## Publishing a project repo
 

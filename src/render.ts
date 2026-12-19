@@ -4,7 +4,7 @@ import type { Content, Project, Quote, Story } from './types';
 /** `page` is for subpages; the homepage uses the defaults. */
 export function renderHead(
   c: Content,
-  page: { title?: string; path: string; description?: string } = { path: '/' },
+  page: { title?: string; path: string; description?: string; noindex?: boolean } = { path: '/' },
 ): string {
   const title = page.title ? `${page.title} · ${c.name}` : c.name;
   const description = page.description ?? c.description;
@@ -19,6 +19,7 @@ export function renderHead(
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
     '<meta name="twitter:card" content="summary_large_image">',
+    ...(page.noindex ? ['<meta name="robots" content="noindex">'] : []),
   ].join('\n    ');
 }
 
@@ -117,6 +118,17 @@ export function renderWorkBody(c: Content): string {
         ${w.stories.map(renderStory).join('\n        ')}
         </ul>
       </section>
+    </main>
+    ${renderFooter(c)}`;
+}
+
+export function renderNotFoundBody(c: Content): string {
+  return `<header class="page-header">
+      <a class="home" href="/">← ${e(c.name)}</a>
+      <h1>${e(c.notFound.title)}</h1>
+    </header>
+    <main>
+      <p>${e(c.notFound.text)}</p>
     </main>
     ${renderFooter(c)}`;
 }

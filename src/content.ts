@@ -75,7 +75,7 @@ export const content: Content = {
       },
     },
   ],
-  // The /work/ page. Quotes need each person's OK before launch; reviews are usually confidential.
+  // The /work/ page.
   work: {
     linkLabel: 'Learn more about my professional life',
     title: 'Work',
@@ -126,5 +126,9 @@ export const content: Content = {
         ],
       },
     ],
+  },
+  notFound: {
+    title: 'Page not found',
+    text: "There's nothing at this address. It may have moved, or the link may have a typo.",
   },
 };
