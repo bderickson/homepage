@@ -1,5 +1,9 @@
 # homepage
 
+[![CI](https://github.com/bderickson/homepage/actions/workflows/ci.yml/badge.svg)](https://github.com/bderickson/homepage/actions/workflows/ci.yml)
+
+Live at [derickson.me](https://derickson.me).
+
 Brian Derickson's personal homepage: two static pages (`/` and `/work/`), rendered at build time with Vite + TypeScript. It ships no client-side JavaScript.
 
 ```bash
