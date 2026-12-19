@@ -36,7 +36,3 @@ npm run build    # static output in dist/
 - Trailing-slash URLs, so each page has one address
 
 `public/robots.txt` and `public/sitemap.xml` cover search engines. Add new pages to the sitemap.
-
-## Publishing a project repo
-
-Each side-project repo is reviewed before it's linked here. See [docs/publishing/checklist.md](docs/publishing/checklist.md).

@@ -21,7 +21,7 @@ export const content: Content = {
     { label: 'GitHub', href: 'https://github.com/bderickson' },
     { label: 'Email', href: 'mailto:brian.r.derickson@gmail.com' },
   ],
-  // repoUrl is added by each project's publishing PR (see docs/publishing/checklist.md).
+  // A project gets a repoUrl once its repo is public.
   projects: [
     {
       name: 'Would You Rather',
