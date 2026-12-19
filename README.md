@@ -43,4 +43,4 @@ npm run build    # static output in dist/
 
 ## License
 
-The code is [MIT](LICENSE). The content (copy, photos, resume) is not covered and stays all rights reserved.
+The code is [MIT](LICENSE). The content isn't covered and stays all rights reserved: the copy in `src/content.ts`, the images and resume in `public/`, and `assets/og.html`.
