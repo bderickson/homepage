@@ -1,6 +1,6 @@
 # homepage
 
-Brian Derickson's personal homepage: a single static page, rendered at build time with Vite + TypeScript. It ships no client-side JavaScript.
+Brian Derickson's personal homepage: two static pages (`/` and `/work/`), rendered at build time with Vite + TypeScript. It ships no client-side JavaScript.
 
 ```bash
 npm install
@@ -11,10 +11,12 @@ npm run build    # static output in dist/
 
 ## Editing
 
-- All copy and links are in [`src/content.ts`](src/content.ts). `grep -n 'TODO:' src/content.ts` lists what's left.
-- Resume: drop the PDF at `public/resume.pdf` and set the Resume link's `href` to `/resume.pdf`.
-- A link with `href: ''` isn't rendered, and neither is a project link that isn't set.
-- When the copy is real, set `draft: false` (this removes `noindex`) and update the draft assertion in `tests/content.test.ts`.
+- All copy and links are in [`src/content.ts`](src/content.ts), including the `/work/` page (`work/index.html`).
+- Resume: replace `public/resume.pdf` with a fresh PDF download of the resume.
+- Header photo: `public/photo.jpg`, a 640px square. The link preview uses it too, so regenerate `public/og.png` after changing it.
+- Link preview: edit `assets/og.html`, then regenerate `public/og.png` from the repo root (macOS, Chrome):
+  `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot="$PWD/public/og.png" "file://$PWD/assets/og.html"`
+- A link with an empty `href` is hidden, which turns it off without deleting it.
 
 ## Deploying
 
