@@ -36,3 +36,7 @@ npm run build    # static output in dist/
 - Trailing-slash URLs, so each page has one address
 
 `public/robots.txt` and `public/sitemap.xml` cover search engines. Add new pages to the sitemap.
+
+## License
+
+The code is [MIT](LICENSE). The content (copy, photos, resume) is not covered and stays all rights reserved.
