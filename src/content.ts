@@ -63,11 +63,12 @@ export const content: Content = {
     {
       name: 'Family Dashboard',
       description:
-        "We're a busy family, so I put our Google Calendar on the wall, with color-coded events to help us keep track of who needs to be where. It's an extra monitor and a Raspberry Pi running MagicMirror², plus a small electrical project to add an outlet. I also made a custom widget that pulls a random dad joke from GroanDeck. The jokes are my favorite part, and my family's too, though they won't admit it.",
+        "We're a busy family, so I put our Google Calendar on the wall, with color-coded events to help us keep track of who needs to be where. It's an extra monitor and a Raspberry Pi running MagicMirror², plus a small electrical project to add an outlet. I also wrote MMM-DadJoke, a small open-source MagicMirror² module that pulls a fresh dad joke from GroanDeck every hour. The jokes are my favorite part, and my family's too, though they won't admit it.",
       links: [
         { label: 'MagicMirror²', href: 'https://github.com/MagicMirrorOrg/MagicMirror' },
         { label: 'GroanDeck', href: 'https://groandeck.com/' },
       ],
+      repoUrl: 'https://github.com/bderickson/MMM-DadJoke',
       image: {
         src: '/family-dashboard.jpg',
         wide: true,
