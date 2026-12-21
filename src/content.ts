@@ -38,6 +38,7 @@ export const content: Content = {
       name: "Today's Excuses",
       description: "Need a silly astrological excuse for why something isn't working? Look no further!",
       liveUrl: 'https://excuses.derickson.me',
+      repoUrl: 'https://github.com/bderickson/excuses',
     },
     {
       name: 'STL Seasons',
