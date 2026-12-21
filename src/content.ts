@@ -50,6 +50,12 @@ export const content: Content = {
       description: 'A simple game of planetary conquest, built with my son.',
       liveUrl: 'https://planet-wars.derickson.me',
     },
+    {
+      name: 'Wheel of Whatever',
+      description: 'A big, loud, colorful spinny wheel for deciding things, like what to get my wife.',
+      liveUrl: 'https://wheel.derickson.me',
+      repoUrl: 'https://github.com/bderickson/wheel-of-whatever',
+    },
   ],
   // Hardware and home projects, mostly built on other people's open-source work.
   otherProjects: [
