@@ -27,6 +27,7 @@ export const content: Content = {
       name: 'Would You Rather',
       description: 'Find out how alike you and a friend are with these ridiculous prompts.',
       liveUrl: 'https://wyr.derickson.me',
+      repoUrl: 'https://github.com/bderickson/would-you-rather',
     },
     {
       name: 'Mana Tracker',
@@ -43,7 +44,7 @@ export const content: Content = {
     {
       name: 'STL Seasons',
       description: 'St. Louis has 13 seasons. This is a fork of 12seasons.nyc, updated for STL.',
-      liveUrl: 'https://stl-seasons.derickson.me',
+      liveUrl: 'https://stlseasons.com',
       repoUrl: 'https://github.com/bderickson/stl-seasons',
     },
     {
