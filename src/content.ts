@@ -32,6 +32,7 @@ export const content: Content = {
       name: 'Mana Tracker',
       description: 'A simple way to track mana usage with the Nimble ruleset for D&D.',
       liveUrl: 'https://mana.derickson.me',
+      repoUrl: 'https://github.com/bderickson/mana-tracker',
     },
     {
       name: "Today's Excuses",
