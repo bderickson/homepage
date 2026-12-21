@@ -44,6 +44,7 @@ export const content: Content = {
       name: 'STL Seasons',
       description: 'St. Louis has 13 seasons. This is a fork of 12seasons.nyc, updated for STL.',
       liveUrl: 'https://stl-seasons.derickson.me',
+      repoUrl: 'https://github.com/bderickson/stl-seasons',
     },
     {
       name: 'Planet Wars',
