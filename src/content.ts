@@ -27,26 +27,36 @@ export const content: Content = {
       name: 'Would You Rather',
       description: 'Find out how alike you and a friend are with these ridiculous prompts.',
       liveUrl: 'https://wyr.derickson.me',
+      repoUrl: 'https://github.com/bderickson/would-you-rather',
     },
     {
       name: 'Mana Tracker',
       description: 'A simple way to track mana usage with the Nimble ruleset for D&D.',
       liveUrl: 'https://mana.derickson.me',
+      repoUrl: 'https://github.com/bderickson/mana-tracker',
     },
     {
       name: "Today's Excuses",
       description: "Need a silly astrological excuse for why something isn't working? Look no further!",
       liveUrl: 'https://excuses.derickson.me',
+      repoUrl: 'https://github.com/bderickson/excuses',
     },
     {
       name: 'STL Seasons',
       description: 'St. Louis has 13 seasons. This is a fork of 12seasons.nyc, updated for STL.',
-      liveUrl: 'https://stl-seasons.derickson.me',
+      liveUrl: 'https://stlseasons.com',
+      repoUrl: 'https://github.com/bderickson/stl-seasons',
     },
     {
       name: 'Planet Wars',
       description: 'A simple game of planetary conquest, built with my son.',
       liveUrl: 'https://planet-wars.derickson.me',
+    },
+    {
+      name: 'Wheel of Whatever',
+      description: 'A big, loud, colorful spinny wheel for deciding things, like what to get my wife.',
+      liveUrl: 'https://wheel.derickson.me',
+      repoUrl: 'https://github.com/bderickson/wheel-of-whatever',
     },
   ],
   // Hardware and home projects, mostly built on other people's open-source work.
