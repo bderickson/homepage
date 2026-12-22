@@ -114,7 +114,7 @@ export const content: Content = {
           "It started with me. After seeing what our early AI adopters were doing, I gave Claude context across the 20+ platforms I manage, which made writing project requirements and guidance much easier. That grew into an infrastructure plugin anyone can install from our internal Claude marketplace, and now the whole team adds and refines its skills.",
           "Some of those skills outgrew a laptop. Our AWS watchers, which read CloudTrail, WAF logs, flow logs, and more, now run as managed agents. They live in a dedicated monitoring account with strict permissions and reach each environment through cross-account roles, so they can see everything without being able to change it.",
           "Incident response is where the team problem shows up most. Skills and plugins are great for sharing what we know ahead of time, but an incident is about what's happening right now, and several people need to see and change that at once. For now, only the incident lead writes human-facing status and investigation details, in a Google Doc. Responders coordinate tasks in a Google Sheet, because it accepts writes from multiple people through its API. That way, anyone can claim a task or a line of investigation and work in parallel. The pattern is simple: AI does the legwork, and a shared Sheet lets people divide the work.",
-          "We used the same pattern for an AI security review of more than 700 repos across most of our acquired platforms. Findings landed in a shared Sheet where engineers claimed fixes for their own codebases, and the high-severity ones were fixed within two weeks.",
+          "We used the same pattern for an AI security review of more than 700 repos across most of our acquired platforms. Findings went into a shared Sheet as soon as the scan finished, so engineers could claim fixes for their own codebases right away.",
         ],
       },
       {
@@ -123,7 +123,7 @@ export const content: Content = {
           "Our platform had only ever run in the US. Then we needed it in the UK to meet latency and data residency requirements. This wound up being a great way to fully understand our stack top to bottom, remove assumptions we didn't even know were there, and improve our provisioning process.",
           'I acted as product and project manager, and the work touched almost everything. On the infrastructure side, we updated and consolidated our infrastructure as code so we could stand up a new AWS account and region with networks, databases, buckets, and everything else the platform needed, in under an hour. On the engineering side, there were hard-coded configurations to update, circular dependencies to break, and many services that had never been started from scratch before.',
           'My job was keeping all of that moving in the same direction. I planned the project, broke it into milestones, ran the standups, met with Sales and Customer Success, clarified requirements, and worked through blockers with the team.',
-          'After six months of work, we went live and opened the door to new UK customers and expansions to existing deals.',
+          'After six months of work, the platform is running in the UK and in testing, and our SMS product there is already live and accepting customers.',
         ],
       },
       {
