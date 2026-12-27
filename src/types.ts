@@ -34,6 +34,8 @@ export interface WorkPage {
   title: string;
   /** Search-result and link-preview summary for /work/. */
   description: string;
+  /** One entry per paragraph. The section is left out when empty. */
+  intro: string[];
   stories: Story[];
   /** The quotes section is left out when empty. */
   quotes: Quote[];

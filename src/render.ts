@@ -100,6 +100,13 @@ function renderQuote(q: Quote): string {
 
 export function renderWorkBody(c: Content): string {
   const w = c.work;
+  const intro = w.intro.length
+    ? `
+      <section id="approach">
+        <h2>How I work</h2>
+        ${w.intro.map((para) => `<p>${e(para)}</p>`).join('\n        ')}
+      </section>`
+    : '';
   const quotes = w.quotes.length
     ? `
       <section id="quotes">
@@ -111,7 +118,7 @@ export function renderWorkBody(c: Content): string {
       <a class="home" href="/">← ${e(c.name)}</a>
       <h1>${e(w.title)}</h1>
     </header>
-    <main>${quotes}
+    <main>${intro}${quotes}
       <section id="stories">
         <h2>Stories</h2>
         <ul class="projects">
