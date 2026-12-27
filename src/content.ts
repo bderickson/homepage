@@ -10,10 +10,9 @@ export const content: Content = {
   previewImage: { src: '/og.png' },
   photo: { src: '/photo.jpg' },
   about: [
-    "I'm a technical leader with a broad background. I started out writing software, moved into Kubernetes and cloud infrastructure, and now lead an infrastructure department. I've been a team of one, and I've built a team of 20+ engineers across four teams and several continents.",
-    "What ties it all together is that I like understanding complex systems. That's what draws me to both the technical and the managerial sides of my work, and it's why I love history and long book series with lots of world-building.",
-    "The best solutions I've been part of came from a group of people who all understood the problem. I like helping a team get to that point, whether we're working through an outage with engineers or planning something new with Finance, HR, or Sales. One person might move faster, but a team goes further.",
-    'Outside of work, most of my time goes to my wife, kids, and home. I also like building things just for fun, usually inspired by friends and family. A few of those projects are below.',
+    "I'm a software and infrastructure leader with a broad background. I've written software, run Kubernetes and cloud infrastructure, been a team of one, and built a department of more than 20 engineers across several continents. I like doing work that makes a difference, with people who want the same thing.",
+    "Outside of work, I'm a husband and a dad of three. I'm always looking for ways to automate and improve our busy lives, and I build games inspired by my kids.",
+    'My projects are below. Have fun with them, and send me feedback!',
   ],
   links: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/bderickson/' },
@@ -23,6 +22,12 @@ export const content: Content = {
   ],
   // A project gets a repoUrl once its repo is public.
   projects: [
+    {
+      name: 'Pilfer',
+      description:
+        'A stealth game about a jealous penguin who sneaks through sleeping houses, stealing Christmas one town at a time.',
+      liveUrl: 'https://pilfer.derickson.me',
+    },
     {
       name: 'Would You Rather',
       description: 'Find out how alike you and a friend are with these ridiculous prompts.',
@@ -91,6 +96,10 @@ export const content: Content = {
     linkLabel: 'Learn more about my professional life',
     title: 'Work',
     description: 'Stories from leading infrastructure teams, and what former managers say about working with Brian.',
+    intro: [
+      "I started out writing software, moved into Kubernetes and cloud infrastructure, and now lead an infrastructure department. What ties it all together is that I like understanding complex systems. That's what draws me to both the technical and the managerial sides of my work, and it's why I love history and long book series with lots of world-building.",
+      "The best solutions I've been part of came from a group of people who all understood the problem. I like helping a team get to that point, whether we're working through an outage with engineers or planning something new with Finance, HR, or Sales. One person might move faster, but a team goes further.",
+    ],
     quotes: [
       {
         text: 'Brian always seeks a complete understanding of complex systems and strives to build the right mental model not only for himself, but for an entire team.',

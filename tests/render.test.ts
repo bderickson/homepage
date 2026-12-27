@@ -42,6 +42,7 @@ const fixture: Content = {
     linkLabel: 'More about my work',
     title: 'Work',
     description: 'Stories & quotes',
+    intro: ['Work intro one.', 'Work intro two.'],
     stories: [
       { title: 'First story', body: ['Para one.', 'Para two.'] },
       { title: 'Second story', body: ['Only para.'] },
@@ -201,6 +202,17 @@ describe('renderBody', () => {
 });
 
 describe('renderWorkBody', () => {
+  it('opens with the intro paragraphs, in order', () => {
+    const doc = parse(renderWorkBody(fixture));
+    expect(doc.querySelector('main')?.firstElementChild?.id).toBe('approach');
+    expect(texts(doc.querySelectorAll('#approach p'))).toEqual(fixture.work.intro);
+  });
+
+  it('leaves out the intro section when it is empty', () => {
+    const doc = parse(renderWorkBody({ ...fixture, work: { ...fixture.work, intro: [] } }));
+    expect(doc.querySelector('#approach')).toBeNull();
+  });
+
   it('links back home, then shows the page title', () => {
     const doc = parse(renderWorkBody(fixture));
     const home = doc.querySelector('header a');
